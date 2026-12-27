@@ -1,0 +1,209 @@
+Rebalance_Date,Portfolio,Method,Strategy,Weight
+2017-12-31,Portfolio A,CHF Optimized,Value,0.20000000000000023
+2017-12-31,Portfolio A,CHF Optimized,Size,2.2551405187698492e-17
+2017-12-31,Portfolio A,CHF Optimized,Momentum,0.0
+2017-12-31,Portfolio A,CHF Optimized,Quality,0.0
+2017-12-31,Portfolio A,CHF Optimized,Low_Beta,0.4
+2017-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.4
+2017-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2017-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2017-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2017-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2017-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2017-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2017-12-31,Portfolio B,CHF Optimized,Value,0.19999999999999962
+2017-12-31,Portfolio B,CHF Optimized,Size,1.3010426069826053e-16
+2017-12-31,Portfolio B,CHF Optimized,Momentum,0.0
+2017-12-31,Portfolio B,CHF Optimized,Quality,4.163336342344337e-17
+2017-12-31,Portfolio B,CHF Optimized,Low_Beta,0.4
+2017-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.4
+2017-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,9.497611030973019e-17
+2017-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2017-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2017-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2017-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2017-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2017-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2017-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2018-12-31,Portfolio A,CHF Optimized,Value,0.0
+2018-12-31,Portfolio A,CHF Optimized,Size,0.0
+2018-12-31,Portfolio A,CHF Optimized,Momentum,0.06160014807635454
+2018-12-31,Portfolio A,CHF Optimized,Quality,0.3586900622304192
+2018-12-31,Portfolio A,CHF Optimized,Low_Beta,0.17970978969322643
+2018-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.4
+2018-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2018-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2018-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2018-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2018-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2018-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2018-12-31,Portfolio B,CHF Optimized,Value,0.0
+2018-12-31,Portfolio B,CHF Optimized,Size,0.04087783880957524
+2018-12-31,Portfolio B,CHF Optimized,Momentum,6.954360265184166e-18
+2018-12-31,Portfolio B,CHF Optimized,Quality,0.27272919423776726
+2018-12-31,Portfolio B,CHF Optimized,Low_Beta,7.359039212979171e-18
+2018-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.2863929669526576
+2018-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.4
+2018-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2018-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2018-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2018-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2018-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2018-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2018-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2019-12-31,Portfolio A,CHF Optimized,Value,0.27408988254380595
+2019-12-31,Portfolio A,CHF Optimized,Size,0.0
+2019-12-31,Portfolio A,CHF Optimized,Momentum,0.09257799137523573
+2019-12-31,Portfolio A,CHF Optimized,Quality,0.0
+2019-12-31,Portfolio A,CHF Optimized,Low_Beta,0.23333212608095844
+2019-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.4
+2019-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2019-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2019-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2019-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2019-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2019-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2019-12-31,Portfolio B,CHF Optimized,Value,0.274093565911026
+2019-12-31,Portfolio B,CHF Optimized,Size,5.561152463550746e-17
+2019-12-31,Portfolio B,CHF Optimized,Momentum,0.09257806779891443
+2019-12-31,Portfolio B,CHF Optimized,Quality,5.435283367588757e-17
+2019-12-31,Portfolio B,CHF Optimized,Low_Beta,0.23332836629005957
+2019-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.4
+2019-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.0
+2019-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2019-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2019-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2019-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2019-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2019-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2019-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2020-12-31,Portfolio A,CHF Optimized,Value,0.3999999999999998
+2020-12-31,Portfolio A,CHF Optimized,Size,0.0048663726907477245
+2020-12-31,Portfolio A,CHF Optimized,Momentum,0.006224530525138726
+2020-12-31,Portfolio A,CHF Optimized,Quality,0.22177935625594983
+2020-12-31,Portfolio A,CHF Optimized,Low_Beta,0.3266135418745187
+2020-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.040516198653645315
+2020-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2020-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2020-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2020-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2020-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2020-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2020-12-31,Portfolio B,CHF Optimized,Value,0.3999999999999985
+2020-12-31,Portfolio B,CHF Optimized,Size,0.04845147535933322
+2020-12-31,Portfolio B,CHF Optimized,Momentum,4.7200097640416985e-17
+2020-12-31,Portfolio B,CHF Optimized,Quality,4.424833969378894e-16
+2020-12-31,Portfolio B,CHF Optimized,Low_Beta,0.14194771968203798
+2020-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.03909330045478168
+2020-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.37050750450384823
+2020-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2020-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2020-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2020-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2020-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2020-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2020-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2021-12-31,Portfolio A,CHF Optimized,Value,0.4
+2021-12-31,Portfolio A,CHF Optimized,Size,0.03449760422168554
+2021-12-31,Portfolio A,CHF Optimized,Momentum,0.34384096663206987
+2021-12-31,Portfolio A,CHF Optimized,Quality,0.09875138763388944
+2021-12-31,Portfolio A,CHF Optimized,Low_Beta,0.122910041512354
+2021-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.0
+2021-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2021-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2021-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2021-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2021-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2021-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2021-12-31,Portfolio B,CHF Optimized,Value,0.4
+2021-12-31,Portfolio B,CHF Optimized,Size,0.02349003248807312
+2021-12-31,Portfolio B,CHF Optimized,Momentum,0.31100430259988787
+2021-12-31,Portfolio B,CHF Optimized,Quality,0.08180449150607295
+2021-12-31,Portfolio B,CHF Optimized,Low_Beta,0.13364845764688485
+2021-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.0
+2021-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.0500527157590778
+2021-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2021-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2021-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2021-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2021-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2021-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2021-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2022-12-31,Portfolio A,CHF Optimized,Value,0.0
+2022-12-31,Portfolio A,CHF Optimized,Size,0.04354662645718381
+2022-12-31,Portfolio A,CHF Optimized,Momentum,0.23786732169727484
+2022-12-31,Portfolio A,CHF Optimized,Quality,0.4
+2022-12-31,Portfolio A,CHF Optimized,Low_Beta,0.13464245522763943
+2022-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.1839435966179019
+2022-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2022-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2022-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2022-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2022-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2022-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2022-12-31,Portfolio B,CHF Optimized,Value,4.372746395963299e-17
+2022-12-31,Portfolio B,CHF Optimized,Size,0.0
+2022-12-31,Portfolio B,CHF Optimized,Momentum,7.422224205174714e-17
+2022-12-31,Portfolio B,CHF Optimized,Quality,0.2914820369464549
+2022-12-31,Portfolio B,CHF Optimized,Low_Beta,0.25155142928336227
+2022-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.10712245029017532
+2022-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.34984408348000734
+2022-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2022-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2022-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2022-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2022-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2022-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2022-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2023-12-31,Portfolio A,CHF Optimized,Value,0.4
+2023-12-31,Portfolio A,CHF Optimized,Size,0.0
+2023-12-31,Portfolio A,CHF Optimized,Momentum,7.400427804343512e-17
+2023-12-31,Portfolio A,CHF Optimized,Quality,0.39999999999999986
+2023-12-31,Portfolio A,CHF Optimized,Low_Beta,0.20000000000000015
+2023-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,1.0573213499561989e-17
+2023-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2023-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2023-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2023-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2023-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2023-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2023-12-31,Portfolio B,CHF Optimized,Value,0.39999999999999997
+2023-12-31,Portfolio B,CHF Optimized,Size,3.221990553815627e-17
+2023-12-31,Portfolio B,CHF Optimized,Momentum,0.0
+2023-12-31,Portfolio B,CHF Optimized,Quality,0.4
+2023-12-31,Portfolio B,CHF Optimized,Low_Beta,0.16972785853654163
+2023-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.0
+2023-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.030272141463458406
+2023-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2023-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2023-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2023-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2023-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2023-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2023-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2024-12-31,Portfolio A,CHF Optimized,Value,7.695270479094762e-17
+2024-12-31,Portfolio A,CHF Optimized,Size,0.09069901761690162
+2024-12-31,Portfolio A,CHF Optimized,Momentum,0.0
+2024-12-31,Portfolio A,CHF Optimized,Quality,0.3264413653553339
+2024-12-31,Portfolio A,CHF Optimized,Low_Beta,0.18285961702776443
+2024-12-31,Portfolio A,CHF Optimized,TSMOM_Equity,0.4
+2024-12-31,Portfolio A,CHF Equal Weight,Value,0.16666666666666666
+2024-12-31,Portfolio A,CHF Equal Weight,Size,0.16666666666666666
+2024-12-31,Portfolio A,CHF Equal Weight,Momentum,0.16666666666666666
+2024-12-31,Portfolio A,CHF Equal Weight,Quality,0.16666666666666666
+2024-12-31,Portfolio A,CHF Equal Weight,Low_Beta,0.16666666666666666
+2024-12-31,Portfolio A,CHF Equal Weight,TSMOM_Equity,0.16666666666666666
+2024-12-31,Portfolio B,CHF Optimized,Value,0.0
+2024-12-31,Portfolio B,CHF Optimized,Size,0.09069413840610623
+2024-12-31,Portfolio B,CHF Optimized,Momentum,0.0
+2024-12-31,Portfolio B,CHF Optimized,Quality,0.32643569278291984
+2024-12-31,Portfolio B,CHF Optimized,Low_Beta,0.18287016881097448
+2024-12-31,Portfolio B,CHF Optimized,TSMOM_Equity,0.4
+2024-12-31,Portfolio B,CHF Optimized,TSMOM_MultiAsset,0.0
+2024-12-31,Portfolio B,CHF Equal Weight,Value,0.14285714285714285
+2024-12-31,Portfolio B,CHF Equal Weight,Size,0.14285714285714285
+2024-12-31,Portfolio B,CHF Equal Weight,Momentum,0.14285714285714285
+2024-12-31,Portfolio B,CHF Equal Weight,Quality,0.14285714285714285
+2024-12-31,Portfolio B,CHF Equal Weight,Low_Beta,0.14285714285714285
+2024-12-31,Portfolio B,CHF Equal Weight,TSMOM_Equity,0.14285714285714285
+2024-12-31,Portfolio B,CHF Equal Weight,TSMOM_MultiAsset,0.14285714285714285
