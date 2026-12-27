@@ -1,0 +1,417 @@
+Rebalance_Date,Portfolio,Method,Strategy,Weight
+2017-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2017-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2017-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2017-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2017-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2017-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2017-12-31,Portfolio A,Return Forecast Optimized,Value,0.35578754576765725
+2017-12-31,Portfolio A,Return Forecast Optimized,Size,0.04056818066291085
+2017-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.0
+2017-12-31,Portfolio A,Return Forecast Optimized,Quality,0.04162069402688295
+2017-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,0.39999999999999986
+2017-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.16202357954254926
+2017-12-31,Portfolio A,Minimum Variance,Value,0.27246868953423564
+2017-12-31,Portfolio A,Minimum Variance,Size,0.1724810995732694
+2017-12-31,Portfolio A,Minimum Variance,Momentum,3.042542346537447e-18
+2017-12-31,Portfolio A,Minimum Variance,Quality,0.10772860223000558
+2017-12-31,Portfolio A,Minimum Variance,Low_Beta,0.3882849954952092
+2017-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,0.059036613167280115
+2017-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.3052331907811738
+2017-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.10023788407775455
+2017-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.0001885308696973737
+2017-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.08934251689956663
+2017-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.3999999999999574
+2017-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.10499787737185026
+2017-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2017-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2017-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2017-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2017-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2017-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2017-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2017-12-31,Portfolio B,Return Forecast Optimized,Value,0.35578909224061445
+2017-12-31,Portfolio B,Return Forecast Optimized,Size,0.04056739246872205
+2017-12-31,Portfolio B,Return Forecast Optimized,Momentum,2.7212988336929956e-15
+2017-12-31,Portfolio B,Return Forecast Optimized,Quality,0.041619867340840576
+2017-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.39999999999998315
+2017-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,0.16202364794983443
+2017-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,2.744758583969263e-15
+2017-12-31,Portfolio B,Minimum Variance,Value,0.27855960588440964
+2017-12-31,Portfolio B,Minimum Variance,Size,0.17117132330678075
+2017-12-31,Portfolio B,Minimum Variance,Momentum,2.9434394917086937e-18
+2017-12-31,Portfolio B,Minimum Variance,Quality,0.10996893114120818
+2017-12-31,Portfolio B,Minimum Variance,Low_Beta,0.35576383068736306
+2017-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.05221341494037625
+2017-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.032322894039862285
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.3145801700180438
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.09235020779650101
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,8.108991993507897e-15
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.07075444350689832
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.399999999999976
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.09807757870824788
+2017-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.024237599970325055
+2018-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2018-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2018-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2018-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2018-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2018-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2018-12-31,Portfolio A,Return Forecast Optimized,Value,0.19137820495156038
+2018-12-31,Portfolio A,Return Forecast Optimized,Size,0.1493847392576083
+2018-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.14533225881035594
+2018-12-31,Portfolio A,Return Forecast Optimized,Quality,0.153542141440552
+2018-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,0.2792976231918332
+2018-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.08106503234809008
+2018-12-31,Portfolio A,Minimum Variance,Value,0.21026331181319569
+2018-12-31,Portfolio A,Minimum Variance,Size,0.18683653109012385
+2018-12-31,Portfolio A,Minimum Variance,Momentum,0.17245870887613493
+2018-12-31,Portfolio A,Minimum Variance,Quality,0.0956434954687552
+2018-12-31,Portfolio A,Minimum Variance,Low_Beta,0.3042271927301507
+2018-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,0.030570760021639744
+2018-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.18314722599801966
+2018-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.11943197438532945
+2018-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.16774256068939597
+2018-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.06854177186299382
+2018-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.4
+2018-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.06113646706426108
+2018-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2018-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2018-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2018-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2018-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2018-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2018-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2018-12-31,Portfolio B,Return Forecast Optimized,Value,0.19431414208433131
+2018-12-31,Portfolio B,Return Forecast Optimized,Size,0.1590951087252687
+2018-12-31,Portfolio B,Return Forecast Optimized,Momentum,0.08755339902244315
+2018-12-31,Portfolio B,Return Forecast Optimized,Quality,0.14350044975425763
+2018-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.1626016461239011
+2018-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,0.03657557681886507
+2018-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.216359677470933
+2018-12-31,Portfolio B,Minimum Variance,Value,0.2105767131720473
+2018-12-31,Portfolio B,Minimum Variance,Size,0.18856431748481078
+2018-12-31,Portfolio B,Minimum Variance,Momentum,0.1552783097661473
+2018-12-31,Portfolio B,Minimum Variance,Quality,0.0943860231112071
+2018-12-31,Portfolio B,Minimum Variance,Low_Beta,0.2703475255347396
+2018-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.019311652415496466
+2018-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.061535458515551526
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.18400001145851586
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.11823670827545046
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.14774206325736
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.05908572768679344
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.38000633549410806
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.04844482705041142
+2018-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.0624843267773606
+2019-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2019-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2019-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2019-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2019-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2019-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2019-12-31,Portfolio A,Return Forecast Optimized,Value,0.2820928566200885
+2019-12-31,Portfolio A,Return Forecast Optimized,Size,0.12517823168048398
+2019-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.12528041781217258
+2019-12-31,Portfolio A,Return Forecast Optimized,Quality,0.05960387079387495
+2019-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,0.334980028453495
+2019-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.07286459463988491
+2019-12-31,Portfolio A,Minimum Variance,Value,0.16549181857840706
+2019-12-31,Portfolio A,Minimum Variance,Size,0.23902191429547134
+2019-12-31,Portfolio A,Minimum Variance,Momentum,0.10832533781582859
+2019-12-31,Portfolio A,Minimum Variance,Quality,0.1957911341099854
+2019-12-31,Portfolio A,Minimum Variance,Low_Beta,0.2689564368607762
+2019-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,0.02241335833953142
+2019-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.33353021090043944
+2019-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.058904351681940796
+2019-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.15820007470300007
+2019-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.0
+2019-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.39697432032188
+2019-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.052391042392739985
+2019-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2019-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2019-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2019-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2019-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2019-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2019-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2019-12-31,Portfolio B,Return Forecast Optimized,Value,0.2722457349902475
+2019-12-31,Portfolio B,Return Forecast Optimized,Size,0.13803896308082186
+2019-12-31,Portfolio B,Return Forecast Optimized,Momentum,0.10760533816737161
+2019-12-31,Portfolio B,Return Forecast Optimized,Quality,0.08127950856800484
+2019-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.30146577400456676
+2019-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,0.06726040194373287
+2019-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.03210427924525469
+2019-12-31,Portfolio B,Minimum Variance,Value,0.14519962191339444
+2019-12-31,Portfolio B,Minimum Variance,Size,0.26807451145185396
+2019-12-31,Portfolio B,Minimum Variance,Momentum,0.05915153591675775
+2019-12-31,Portfolio B,Minimum Variance,Quality,0.2484500568530209
+2019-12-31,Portfolio B,Minimum Variance,Low_Beta,0.17796215973340188
+2019-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.009809108322200909
+2019-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.09135300580937025
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.33353131171484185
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.05890378739674684
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.1582000765485904
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,1.100044864972712e-16
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.3969732797475485
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.052391544592272334
+2019-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.0
+2020-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2020-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2020-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2020-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2020-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2020-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2020-12-31,Portfolio A,Return Forecast Optimized,Value,0.4
+2020-12-31,Portfolio A,Return Forecast Optimized,Size,0.19761452471371996
+2020-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.23232059446315748
+2020-12-31,Portfolio A,Return Forecast Optimized,Quality,0.17006488082312132
+2020-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,2.2010354431641617e-15
+2020-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.0
+2020-12-31,Portfolio A,Minimum Variance,Value,0.08651415313228511
+2020-12-31,Portfolio A,Minimum Variance,Size,0.3745702599139007
+2020-12-31,Portfolio A,Minimum Variance,Momentum,0.14727471164042988
+2020-12-31,Portfolio A,Minimum Variance,Quality,0.3636669732211862
+2020-12-31,Portfolio A,Minimum Variance,Low_Beta,0.027973902092198185
+2020-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,1.751664134921893e-18
+2020-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.4
+2020-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.17879563132527132
+2020-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.34132676159498637
+2020-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.07987760707974231
+2020-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.0
+2020-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.0
+2020-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2020-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2020-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2020-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2020-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2020-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2020-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2020-12-31,Portfolio B,Return Forecast Optimized,Value,0.3999999999999934
+2020-12-31,Portfolio B,Return Forecast Optimized,Size,0.1775185084240355
+2020-12-31,Portfolio B,Return Forecast Optimized,Momentum,0.12986751731356228
+2020-12-31,Portfolio B,Return Forecast Optimized,Quality,0.07077390098038926
+2020-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.0
+2020-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,2.0780098710619793e-14
+2020-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.2218400732820125
+2020-12-31,Portfolio B,Minimum Variance,Value,0.1146543745021008
+2020-12-31,Portfolio B,Minimum Variance,Size,0.3503057744286924
+2020-12-31,Portfolio B,Minimum Variance,Momentum,0.10332195111476687
+2020-12-31,Portfolio B,Minimum Variance,Quality,0.29718475214869355
+2020-12-31,Portfolio B,Minimum Variance,Low_Beta,0.021459282637834427
+2020-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.0
+2020-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.11307386516791205
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.4
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.16750202043212126
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.2543917121851894
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.023676461900179177
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.0
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.0
+2020-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.1544298054825121
+2021-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2021-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2021-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2021-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2021-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2021-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2021-12-31,Portfolio A,Return Forecast Optimized,Value,0.3999999999992406
+2021-12-31,Portfolio A,Return Forecast Optimized,Size,0.15996609029540027
+2021-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.3149144567666019
+2021-12-31,Portfolio A,Return Forecast Optimized,Quality,0.12511945293736904
+2021-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,5.537685914453292e-13
+2021-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,8.343494504938436e-13
+2021-12-31,Portfolio A,Minimum Variance,Value,0.024171250702042513
+2021-12-31,Portfolio A,Minimum Variance,Size,0.4
+2021-12-31,Portfolio A,Minimum Variance,Momentum,0.18234656442484834
+2021-12-31,Portfolio A,Minimum Variance,Quality,0.3766965179163735
+2021-12-31,Portfolio A,Minimum Variance,Low_Beta,0.016785666956735817
+2021-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,7.521652571618187e-19
+2021-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.4
+2021-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.04259872823981707
+2021-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.28243654356893805
+2021-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.08057618414688417
+2021-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.1943885440443615
+2021-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.0
+2021-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2021-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2021-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2021-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2021-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2021-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2021-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2021-12-31,Portfolio B,Return Forecast Optimized,Value,0.3999999999999999
+2021-12-31,Portfolio B,Return Forecast Optimized,Size,0.15793121960287806
+2021-12-31,Portfolio B,Return Forecast Optimized,Momentum,0.30512581635137137
+2021-12-31,Portfolio B,Return Forecast Optimized,Quality,0.11944839133696022
+2021-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.0
+2021-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,0.0
+2021-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.01749457270879567
+2021-12-31,Portfolio B,Minimum Variance,Value,0.01249163389811797
+2021-12-31,Portfolio B,Minimum Variance,Size,0.4
+2021-12-31,Portfolio B,Minimum Variance,Momentum,0.14322726945889805
+2021-12-31,Portfolio B,Minimum Variance,Quality,0.3629062996152483
+2021-12-31,Portfolio B,Minimum Variance,Low_Beta,0.02640331601428321
+2021-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.0
+2021-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.05497148101345253
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.4
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.024921188442292935
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.23131511675336253
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.0549243259485338
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.21087999184625003
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,2.673476295324249e-16
+2021-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.07795937700956036
+2022-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2022-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2022-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2022-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2022-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2022-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2022-12-31,Portfolio A,Return Forecast Optimized,Value,4.777963565122758e-16
+2022-12-31,Portfolio A,Return Forecast Optimized,Size,0.39999999999999963
+2022-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.19461810623384984
+2022-12-31,Portfolio A,Return Forecast Optimized,Quality,0.3529189159356741
+2022-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,0.03669872827326024
+2022-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.01576424955721573
+2022-12-31,Portfolio A,Minimum Variance,Value,0.007859839363517026
+2022-12-31,Portfolio A,Minimum Variance,Size,0.4
+2022-12-31,Portfolio A,Minimum Variance,Momentum,0.1807248658486455
+2022-12-31,Portfolio A,Minimum Variance,Quality,0.34624306899328916
+2022-12-31,Portfolio A,Minimum Variance,Low_Beta,0.06517222579454829
+2022-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,7.209944447028604e-18
+2022-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.12294912084566689
+2022-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.2277264579821738
+2022-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.26263430918324865
+2022-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.2689150405040194
+2022-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.08007832726014524
+2022-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.03769674422474602
+2022-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2022-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2022-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2022-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2022-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2022-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2022-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2022-12-31,Portfolio B,Return Forecast Optimized,Value,0.0
+2022-12-31,Portfolio B,Return Forecast Optimized,Size,0.39999999999999986
+2022-12-31,Portfolio B,Return Forecast Optimized,Momentum,0.11739797830759266
+2022-12-31,Portfolio B,Return Forecast Optimized,Quality,0.310451955219968
+2022-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.05230254307009959
+2022-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,1.6207416514074465e-16
+2022-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.11984752340233983
+2022-12-31,Portfolio B,Minimum Variance,Value,0.0
+2022-12-31,Portfolio B,Minimum Variance,Size,0.4
+2022-12-31,Portfolio B,Minimum Variance,Momentum,0.12574330031136424
+2022-12-31,Portfolio B,Minimum Variance,Quality,0.3192036060086004
+2022-12-31,Portfolio B,Minimum Variance,Low_Beta,0.06888431476393556
+2022-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,7.146829752514226e-18
+2022-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.08616877891609978
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.09457626221662013
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.2277886951333967
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.18419221056901725
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.2613648229575772
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.11532716209224905
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.019473629099574875
+2022-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.09727721793156487
+2023-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2023-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2023-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2023-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2023-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2023-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2023-12-31,Portfolio A,Return Forecast Optimized,Value,0.03718740888789875
+2023-12-31,Portfolio A,Return Forecast Optimized,Size,0.4
+2023-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.05912193947597612
+2023-12-31,Portfolio A,Return Forecast Optimized,Quality,0.4
+2023-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,0.08323315057555711
+2023-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.020457501060567453
+2023-12-31,Portfolio A,Minimum Variance,Value,1.1632357880507996e-17
+2023-12-31,Portfolio A,Minimum Variance,Size,0.4
+2023-12-31,Portfolio A,Minimum Variance,Momentum,0.06276621093066224
+2023-12-31,Portfolio A,Minimum Variance,Quality,0.33854110857847514
+2023-12-31,Portfolio A,Minimum Variance,Low_Beta,0.15738762134786094
+2023-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,0.04130505914300169
+2023-12-31,Portfolio A,Sharpe Forecast Optimized,Value,0.13578911846625677
+2023-12-31,Portfolio A,Sharpe Forecast Optimized,Size,1.668644318179131e-17
+2023-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,0.09399957782998901
+2023-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.2750450540226364
+2023-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.3307374378069384
+2023-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.16442881187417951
+2023-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2023-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2023-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2023-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2023-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2023-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2023-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2023-12-31,Portfolio B,Return Forecast Optimized,Value,0.0
+2023-12-31,Portfolio B,Return Forecast Optimized,Size,0.3999999999999997
+2023-12-31,Portfolio B,Return Forecast Optimized,Momentum,1.2448961566682284e-16
+2023-12-31,Portfolio B,Return Forecast Optimized,Quality,0.4
+2023-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.07119036145037441
+2023-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,0.0
+2023-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.1288096385496262
+2023-12-31,Portfolio B,Minimum Variance,Value,0.0
+2023-12-31,Portfolio B,Minimum Variance,Size,0.4
+2023-12-31,Portfolio B,Minimum Variance,Momentum,2.6385427665814208e-17
+2023-12-31,Portfolio B,Minimum Variance,Quality,0.3198132823639213
+2023-12-31,Portfolio B,Minimum Variance,Low_Beta,0.1435639663402636
+2023-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.010417621333993
+2023-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.12620512996182193
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,Value,0.12214099416935417
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,Size,0.0
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.05480869444060928
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.26979528421065396
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.33888173978097497
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.14683128842116047
+2023-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.06754199897724718
+2024-12-31,Portfolio A,Equal Weight,Value,0.16666666666666666
+2024-12-31,Portfolio A,Equal Weight,Size,0.16666666666666666
+2024-12-31,Portfolio A,Equal Weight,Momentum,0.16666666666666666
+2024-12-31,Portfolio A,Equal Weight,Quality,0.16666666666666666
+2024-12-31,Portfolio A,Equal Weight,Low_Beta,0.16666666666666666
+2024-12-31,Portfolio A,Equal Weight,TSMOM_Equity,0.16666666666666666
+2024-12-31,Portfolio A,Return Forecast Optimized,Value,1.8828934853497806e-16
+2024-12-31,Portfolio A,Return Forecast Optimized,Size,0.2108321855465835
+2024-12-31,Portfolio A,Return Forecast Optimized,Momentum,0.0
+2024-12-31,Portfolio A,Return Forecast Optimized,Quality,0.2897206788981967
+2024-12-31,Portfolio A,Return Forecast Optimized,Low_Beta,0.30423711487041905
+2024-12-31,Portfolio A,Return Forecast Optimized,TSMOM_Equity,0.19521002068480062
+2024-12-31,Portfolio A,Minimum Variance,Value,1.4813369805440164e-17
+2024-12-31,Portfolio A,Minimum Variance,Size,0.3411719057059481
+2024-12-31,Portfolio A,Minimum Variance,Momentum,0.03971152796828212
+2024-12-31,Portfolio A,Minimum Variance,Quality,0.19264095376800103
+2024-12-31,Portfolio A,Minimum Variance,Low_Beta,0.39029954016030477
+2024-12-31,Portfolio A,Minimum Variance,TSMOM_Equity,0.036176072397463926
+2024-12-31,Portfolio A,Sharpe Forecast Optimized,Value,8.976512039975712e-17
+2024-12-31,Portfolio A,Sharpe Forecast Optimized,Size,0.0
+2024-12-31,Portfolio A,Sharpe Forecast Optimized,Momentum,1.363670642939987e-16
+2024-12-31,Portfolio A,Sharpe Forecast Optimized,Quality,0.37285306470370644
+2024-12-31,Portfolio A,Sharpe Forecast Optimized,Low_Beta,0.3708388194065557
+2024-12-31,Portfolio A,Sharpe Forecast Optimized,TSMOM_Equity,0.25630811588973773
+2024-12-31,Portfolio B,Equal Weight,Value,0.14285714285714285
+2024-12-31,Portfolio B,Equal Weight,Size,0.14285714285714285
+2024-12-31,Portfolio B,Equal Weight,Momentum,0.14285714285714285
+2024-12-31,Portfolio B,Equal Weight,Quality,0.14285714285714285
+2024-12-31,Portfolio B,Equal Weight,Low_Beta,0.14285714285714285
+2024-12-31,Portfolio B,Equal Weight,TSMOM_Equity,0.14285714285714285
+2024-12-31,Portfolio B,Equal Weight,TSMOM_MultiAsset,0.14285714285714285
+2024-12-31,Portfolio B,Return Forecast Optimized,Value,0.0
+2024-12-31,Portfolio B,Return Forecast Optimized,Size,0.21083323347063987
+2024-12-31,Portfolio B,Return Forecast Optimized,Momentum,8.807538399597342e-17
+2024-12-31,Portfolio B,Return Forecast Optimized,Quality,0.28972060672830346
+2024-12-31,Portfolio B,Return Forecast Optimized,Low_Beta,0.3042367580281354
+2024-12-31,Portfolio B,Return Forecast Optimized,TSMOM_Equity,0.1952094017729215
+2024-12-31,Portfolio B,Return Forecast Optimized,TSMOM_MultiAsset,0.0
+2024-12-31,Portfolio B,Minimum Variance,Value,1.647803616612949e-17
+2024-12-31,Portfolio B,Minimum Variance,Size,0.3231113371807508
+2024-12-31,Portfolio B,Minimum Variance,Momentum,0.0
+2024-12-31,Portfolio B,Minimum Variance,Quality,0.16562417285379408
+2024-12-31,Portfolio B,Minimum Variance,Low_Beta,0.37973251828896804
+2024-12-31,Portfolio B,Minimum Variance,TSMOM_Equity,0.01340771030257448
+2024-12-31,Portfolio B,Minimum Variance,TSMOM_MultiAsset,0.11812426137391265
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,Value,2.104783346461411e-17
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,Size,3.045923052561318e-17
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,Momentum,0.0
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,Quality,0.36792431355559174
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,Low_Beta,0.3693464643484822
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_Equity,0.25252888849467453
+2024-12-31,Portfolio B,Sharpe Forecast Optimized,TSMOM_MultiAsset,0.010200333601251613
